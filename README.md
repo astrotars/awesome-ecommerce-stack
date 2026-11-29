@@ -19,6 +19,7 @@ If you would like to contribute to this growing list, please submit a PR.
 
 ## Email Marketing
 
+* [Poptin](https://www.poptin.com/)
 * [SendGrid](https://sendgrid.com/)
 * [MailChimp](https://mailchimp.com/)
 * [Campaign Monitor](https://www.campaignmonitor.com/)
