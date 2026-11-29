@@ -205,6 +205,7 @@ If you would like to contribute to this growing list, please submit a PR.
 * [ShipWorks](https://www.shipworks.com/)
 * [Shipwire](https://www.shipwire.com/)
 * [ShipLark](https://www.shiplark.com/)
+* [ChinaBrandPath Importer Workbench](https://tools.chinabrandpath.com/) - Free browser-local toolkit for cross-border importers: 6-digit WCO HS lookup, DDP/CIF/FOB landed-cost calculator, LCL fee audit, ISO 2859-1 AQL planner, and 18-digit China USCC supplier verifier.
 
 ## Checkout Optimization
 
