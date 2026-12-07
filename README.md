@@ -205,6 +205,7 @@ If you would like to contribute to this growing list, please submit a PR.
 * [ShipWorks](https://www.shipworks.com/)
 * [Shipwire](https://www.shipwire.com/)
 * [ShipLark](https://www.shiplark.com/)
+* [TradeProfit Studio](https://tradeprofit.windseed.app/)
 
 ## Checkout Optimization
 
