@@ -234,4 +234,5 @@ If you would like to contribute to this growing list, please submit a PR.
 
 * [Asana](https://asana.com/)
 * [Basecamp](https://basecamp.com/)
+* [SellersKit](https://sellerskit.online) - 30 free, browser-based e-commerce calculators, 4x6 thermal label cropper, and CSV generators with zero server uploads.
 * [Taskade](https://taskade.com/) 
