@@ -69,6 +69,7 @@ If you would like to contribute to this growing list, please submit a PR.
 * [Braintree](https://www.braintreepayments.com/)
 * [Chargify](https://www.chargify.com/)
 * [Chargebee](https://www.chargebee.com/)
+* [IMBA Wallet](https://imbawallet.com/) - Crypto-funded virtual Visa/Mastercard cards, travel eSIMs (150+ countries), 20,000+ gift cards & B2B Ed25519 Agent API
 
 ## Instagram
 
