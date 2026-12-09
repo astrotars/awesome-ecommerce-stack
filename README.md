@@ -137,6 +137,7 @@ If you would like to contribute to this growing list, please submit a PR.
 * [Mixpanel](https://mixpanel.com/)
 * [Bento](https://bentonow.com/)
 * [OptimalUX](https://optimalux.com)
+* [Seller Tool Shed ROAS Calculator](https://sellertoolshed.com/roas-calculator/) - Compare ad spend and attributed revenue to calculate return on ad spend.
 
 ## E-commerce Platforms
 
