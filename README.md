@@ -187,7 +187,7 @@ If you would like to contribute to this growing list, please submit a PR.
 * [Seomator](https://seomator.com/)
 * [Google Keyword Planner](https://adwords.google.com/KeywordPlanner)
 * [Lighthouse](https://chrome.google.com/webstore/detail/lighthouse/blipmdconlkpinefehnmjammfjpmpbjk)
-* [Redirect Ledger – Shopify Redirect CSV Checker](https://developer-release-checks.peakedart9.chatgpt.site/#redirect)
+* [Redirect Ledger – Shopify Redirect CSV Checker](https://github.com/vova12345678910/redirect-ledger-shopify-csv-preflight)
 
 ## Design
 
