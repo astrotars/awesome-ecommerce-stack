@@ -27,6 +27,7 @@ If you would like to contribute to this growing list, please submit a PR.
 * [Betaout](https://www.betaout.com/)
 * [Hiver](https://hiverhq.com/)
 * [Good Email Copy](https://www.goodemailcopy.com/)
+* [FairValid](https://fairvalid.com/) — Verify supplied customer email lists before a separate marketing send; account and shared-credit limits apply.
 
 ## Customer Support
 
