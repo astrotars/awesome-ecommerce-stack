@@ -176,6 +176,7 @@ If you would like to contribute to this growing list, please submit a PR.
 * [PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/)
 * [Comodo](https://www.comodo.com/)
 * [Cloudflare](https://cloudflare.com/)
+* [EAA WCAG Action](https://github.com/limbslayer5/eaa-wcag-action) - Open-source MIT CLI and GitHub Action for checking storefront HTML against 14 WCAG 2.2 AA and EU EAA rules.
 * [Google Mobile Friendly Test](https://www.google.com/webmasters/tools/mobile-friendly/)
 
 ## SEO
