@@ -187,6 +187,7 @@ If you would like to contribute to this growing list, please submit a PR.
 * [Seomator](https://seomator.com/)
 * [Google Keyword Planner](https://adwords.google.com/KeywordPlanner)
 * [Lighthouse](https://chrome.google.com/webstore/detail/lighthouse/blipmdconlkpinefehnmjammfjpmpbjk)
+* [MaxGrowth Answers](https://maxgrowth.ai/geo/) - AI search visibility checker and weekly brand tracker across ChatGPT, Perplexity, Gemini, Doubao, Qwen, and DeepSeek.
 
 ## Design
 
