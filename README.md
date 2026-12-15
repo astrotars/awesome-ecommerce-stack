@@ -205,6 +205,8 @@ If you would like to contribute to this growing list, please submit a PR.
 * [ShipWorks](https://www.shipworks.com/)
 * [Shipwire](https://www.shipwire.com/)
 * [ShipLark](https://www.shiplark.com/)
+* [ForthMatch](https://forthmatch.io/) - Ecommerce 3PL fulfillment directory and warehouse matching
+* [ForthRoute](https://forthroute.io/) - Shopify returns, exchanges, and automated return labels
 
 ## Checkout Optimization
 
