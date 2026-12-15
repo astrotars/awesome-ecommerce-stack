@@ -196,6 +196,8 @@ If you would like to contribute to this growing list, please submit a PR.
 * [Sketch](https://www.sketchapp.com/)
 * [Code My UI](https://codemyui.com/)
 * [Beautiful Stores](https://beautifulstores.com/)
+* [Zenvasko Image Studio](https://draw.zenvasko.ai/en) — Free zero-signup browser AI photo editor, PNG cutout & composer.
+* [Fold Product Photo Resizer](https://zenvasko.ai/tools/product-photos/) — Browser-local batch product photo white-padding resizer & CSV export.
 
 ## Fulfillment
 
