@@ -69,6 +69,7 @@ If you would like to contribute to this growing list, please submit a PR.
 * [Braintree](https://www.braintreepayments.com/)
 * [Chargify](https://www.chargify.com/)
 * [Chargebee](https://www.chargebee.com/)
+* [FacturRail](https://zybric.com/facturrail)
 
 ## Instagram
 
