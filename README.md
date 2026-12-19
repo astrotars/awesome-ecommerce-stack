@@ -205,6 +205,7 @@ If you would like to contribute to this growing list, please submit a PR.
 * [ShipWorks](https://www.shipworks.com/)
 * [Shipwire](https://www.shipwire.com/)
 * [ShipLark](https://www.shiplark.com/)
+* [thermal-label-4x6-check](https://github.com/lsustc/thermal-label-4x6-check) - Open-source (MIT) read-only 4×6 thermal shipping label PDF page-box preflight CLI and 203/300 DPI Fit-to-Page scaling troubleshooter
 
 ## Checkout Optimization
 
