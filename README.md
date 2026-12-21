@@ -235,3 +235,4 @@ If you would like to contribute to this growing list, please submit a PR.
 * [Asana](https://asana.com/)
 * [Basecamp](https://basecamp.com/)
 * [Taskade](https://taskade.com/) 
+* [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents, including searchable context from focused windows and calls via local audio transcription, stored on your computer by default. Useful for sales and go-to-market workflows.
