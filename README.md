@@ -7,6 +7,7 @@ If you would like to contribute to this growing list, please submit a PR.
 ## Social Media
 
 * [Hootsweet](https://hootsuite.com/)
+- [PostEverywhere](https://posteverywhere.ai) - Multi-platform social media scheduler for ecommerce brands to publish across LinkedIn, X, Instagram, TikTok, YouTube, Pinterest, Threads, and Facebook from one calendar.
 * [Tweetdeck](https://tweetdeck.com/)
 * [Buffer](https://buffer.com/)
 * [Bit.ly](https://bit.ly/)
