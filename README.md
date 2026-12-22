@@ -61,6 +61,7 @@ If you would like to contribute to this growing list, please submit a PR.
 * [Sirv](https://www.sirv.com/)
 * [Google Products](https://developers.google.com/search/docs/data-types/products)
 * [aShop](https://ashop.co)
+* [FeedRescue](https://feedrescue.hostpilote.com/?ref=gh-awesome-ecomstack) - Free diagnosis of product feed (CSV) errors such as missing GTIN, price, availability or image before they reach Google Merchant Center, with a paid repaired export.
 
 ## Billing
 
