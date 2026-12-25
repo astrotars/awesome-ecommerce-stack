@@ -187,6 +187,7 @@ If you would like to contribute to this growing list, please submit a PR.
 * [Seomator](https://seomator.com/)
 * [Google Keyword Planner](https://adwords.google.com/KeywordPlanner)
 * [Lighthouse](https://chrome.google.com/webstore/detail/lighthouse/blipmdconlkpinefehnmjammfjpmpbjk)
+- [SignalForge](https://signalforgeapps.com/tools/portfolio-checker/) - Free, no-signup WCAG 2.2 accessibility, email DMARC/SPF, and llms.txt GEO audit tools for ecommerce stores and agencies.
 
 ## Design
 
