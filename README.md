@@ -234,4 +234,5 @@ If you would like to contribute to this growing list, please submit a PR.
 
 * [Asana](https://asana.com/)
 * [Basecamp](https://basecamp.com/)
+* [StoreCSV](https://storecsv.com/)
 * [Taskade](https://taskade.com/) 
