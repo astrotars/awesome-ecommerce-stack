@@ -137,6 +137,7 @@ If you would like to contribute to this growing list, please submit a PR.
 * [Mixpanel](https://mixpanel.com/)
 * [Bento](https://bentonow.com/)
 * [OptimalUX](https://optimalux.com)
+* [Marginly](https://marginly.acebiomedlabs.com/) - Break-even ROAS, max CPA and profit-per-order calculator for Shopify, Etsy and Amazon sellers
 
 ## E-commerce Platforms
 
