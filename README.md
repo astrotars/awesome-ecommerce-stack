@@ -108,6 +108,7 @@ If you would like to contribute to this growing list, please submit a PR.
 * [TurnTo](https://www.turntonetworks.com/)
 
 ## Competitive & User Research
+* [Shopify Scraper — Products, Prices & App Stack](https://apify.com/0xnut6/apify-shopify-store-intel)
 
 * [Survey Monkey](https://www.surveymonkey.com/)
 * [Alexa Traffic Rank Toolbar](https://www.alexa.com/toolbar)
