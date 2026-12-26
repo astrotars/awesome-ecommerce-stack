@@ -187,6 +187,7 @@ If you would like to contribute to this growing list, please submit a PR.
 * [Seomator](https://seomator.com/)
 * [Google Keyword Planner](https://adwords.google.com/KeywordPlanner)
 * [Lighthouse](https://chrome.google.com/webstore/detail/lighthouse/blipmdconlkpinefehnmjammfjpmpbjk)
+* [Verpeak](https://verpeak.com) - AI Shopping visibility, buy-box drift, and crawler audit (`robots.txt`, `llms.txt`, `agents.md`, Product JSON-LD) platform for Shopify and ecommerce brands.
 
 ## Design
 
