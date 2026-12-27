@@ -198,6 +198,7 @@ If you would like to contribute to this growing list, please submit a PR.
 * [Beautiful Stores](https://beautifulstores.com/)
 
 ## Fulfillment
+* [ChinaBrandPath Importer Workbench](https://tools.chinabrandpath.com/) - Free browser-local 6-digit HS lookup, DDP/CIF/FOB landed-cost calculator, 18-digit China USCC supplier verifier, and container LFD demurrage tracker.
 
 * [ShipStation](https://app.shipstation.com/)
 * [Shipping Easy](https://shippingeasy.com/)
