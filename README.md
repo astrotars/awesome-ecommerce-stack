@@ -234,4 +234,5 @@ If you would like to contribute to this growing list, please submit a PR.
 
 * [Asana](https://asana.com/)
 * [Basecamp](https://basecamp.com/)
+* [CSV to Shopify Import — column mapper](https://chromewebstore.google.com/detail/obdkghgllmpfhlpincpjkfppglkdliln)
 * [Taskade](https://taskade.com/) 
