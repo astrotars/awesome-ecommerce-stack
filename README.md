@@ -8,6 +8,7 @@ If you would like to contribute to this growing list, please submit a PR.
 
 * [Hootsweet](https://hootsuite.com/)
 * [Tweetdeck](https://tweetdeck.com/)
+* [Sofia](https://www.sofia-post.com/en)
 * [Buffer](https://buffer.com/)
 * [Bit.ly](https://bit.ly/)
 * [SproutSocial](http://sproutsocial.com/)
