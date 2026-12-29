@@ -205,6 +205,7 @@ If you would like to contribute to this growing list, please submit a PR.
 * [ShipWorks](https://www.shipworks.com/)
 * [Shipwire](https://www.shipwire.com/)
 * [ShipLark](https://www.shiplark.com/)
+* [DutyMeter Shopify Liquid Duty Calculator](https://github.com/folkkey/shopify-custom-liquid-duty-calculator) - Free MIT-licensed Shopify Custom Liquid snippets, OS 2.0 section, and <8 KB CDN widget estimating 2026–2028 cross-border import duty, EU €3/HS IOSS, US Section 321 repeal + FY2027 MPF, UK, Japan, Canada, and Australia landed costs.
 
 ## Checkout Optimization
 
