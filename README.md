@@ -205,6 +205,7 @@ If you would like to contribute to this growing list, please submit a PR.
 * [ShipWorks](https://www.shipworks.com/)
 * [Shipwire](https://www.shipwire.com/)
 * [ShipLark](https://www.shiplark.com/)
+* [TareLedger](https://tareledger.crisplo.com/free-eu-packaging-check) - Browser-local EU packaging EPR (Germany LUCID, France CITEO, PPWR) weight calculator for Shopify & WooCommerce CSVs.
 
 ## Checkout Optimization
 
