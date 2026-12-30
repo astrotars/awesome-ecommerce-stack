@@ -205,6 +205,7 @@ If you would like to contribute to this growing list, please submit a PR.
 * [ShipWorks](https://www.shipworks.com/)
 * [Shipwire](https://www.shipwire.com/)
 * [ShipLark](https://www.shiplark.com/)
+* [WareRushAI](https://warerushai.com/) - Real-time inventory & price sync across 30+ webshops, 50+ marketplaces & 165 Mirakl channels with sub-200ms separate desktop office and mobile barcode warehouse views (receiving, pick lists, stocktake, 3PL).
 
 ## Checkout Optimization
 
