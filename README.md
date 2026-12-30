@@ -52,6 +52,7 @@ If you would like to contribute to this growing list, please submit a PR.
 
 * [Google AdWords](https://adwords.google.com/)
 * [Facebook Ads](https://www.facebook.com/business/)
+* [AdPack](https://adpack.crisplo.com/) - Local-first Chrome Side Panel and free web tools for Meta Ad Library creative research & offline CSV/ZIP briefs.
 * [Adroll](https://www.adroll.com/)
 * [Instagram Ads](https://business.instagram.com/advertising)
 
