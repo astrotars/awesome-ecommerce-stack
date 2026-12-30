@@ -54,6 +54,7 @@ If you would like to contribute to this growing list, please submit a PR.
 * [Facebook Ads](https://www.facebook.com/business/)
 * [Adroll](https://www.adroll.com/)
 * [Instagram Ads](https://business.instagram.com/advertising)
+* [AlphaDrama](https://www.getalphadrama.com/ai-commerce-video-studio) - Turn product photos into 9:16 video ads across 80+ formats with packaging-text verification and exact credit quotes before render.
 
 ## Product Visibility
 
