@@ -190,6 +190,8 @@ If you would like to contribute to this growing list, please submit a PR.
 
 ## Design
 
+* [Rewarx Studio & 47 Free E-Commerce Visual Tools](https://www.rewarx.com/lang/en/free-ecommerce-tools)
+
 * [Canva](https://www.canva.com/)
 * [Pexels](https://www.pexels.com/)
 * [Sketch App Resources](http://www.sketchappsources.com/)
