@@ -36,6 +36,7 @@ If you would like to contribute to this growing list, please submit a PR.
 * [Intercom](https://intercom.io/)
 * [HappyFox](https://www.happyfox.com/)
 * [HubSpot](https://www.hubspot.com/)
+* [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with embeddable widgets.
 
 ## Live Chat
 
