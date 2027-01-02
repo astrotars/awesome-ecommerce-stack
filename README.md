@@ -54,6 +54,7 @@ If you would like to contribute to this growing list, please submit a PR.
 * [Facebook Ads](https://www.facebook.com/business/)
 * [Adroll](https://www.adroll.com/)
 * [Instagram Ads](https://business.instagram.com/advertising)
+* [SponsorRadar](https://www.sponsorradar.io) - Podcast and newsletter sponsorship intelligence directory with 5,000+ indexed shows, active sponsor renewal tracking, and CPM rate benchmarks
 
 ## Product Visibility
 
